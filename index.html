@@ -42,7 +42,11 @@ button{font:inherit;cursor:pointer}
 .lightbox-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 20px;border-bottom:1px solid #23252D}
 .lightbox-body{overflow:auto;background:#0E0F13;display:flex;justify-content:center}
 .lightbox-body img{width:100%;height:auto;display:block}
+.hero-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.avatar-wrap{width:176px;height:176px;border-radius:28px;overflow:hidden;border:2px solid #2A2D35;background:radial-gradient(circle at 50% 25%,#232732,#15171C 75%);box-shadow:0 20px 50px rgba(0,0,0,.45);flex-shrink:0}
+.avatar-img{width:100%;height:100%;object-fit:cover;object-position:50% 8%;transform:scale(1.12);display:block}
 @media (max-width:520px){
+  .avatar-wrap{width:124px;height:124px;border-radius:22px}
   .btn{font-size:14px!important;padding:0 16px!important;min-height:44px!important;overflow-wrap:anywhere}
   .header-pad{padding:56px 20px 44px!important}
   .section-pad{padding:64px 20px 40px!important}
@@ -66,12 +70,19 @@ button{font:inherit;cursor:pointer}
 <div style="min-height: 100vh; background: #0E0F13; color: #ECEDEF; font-family: Inter, system-ui, sans-serif; overflow-x: clip">
 
 <header class="header-pad" style="max-width: 1120px; margin: 0 auto; padding: 88px 32px 64px; display: flex; flex-direction: column; gap: 28px">
+<div class="hero-top">
+<div style="display: flex; flex-direction: column; gap: 24px; flex: 1; min-width: 260px">
 <div class="rise" style="display: flex; align-items: center; gap: 12px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: #A3A6AE">
 <span class="dot" style="width: 10px; height: 10px; border-radius: 50%; background: #C8F25A; display: inline-block"></span>
 <span>Open to e-commerce operations roles · New Cairo, Egypt</span>
 </div>
 <h1 class="rise" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(48px, 8vw, 104px); line-height: .95; letter-spacing: -.03em; animation-delay: .05s">Ahmed Ashraf<br>Badawi</h1>
 <div class="bar" style="width: 140px; height: 6px; background: #C8F25A; border-radius: 3px"></div>
+</div>
+<div class="avatar-wrap rise" style="animation-delay: .1s">
+<img class="avatar-img" src="assets/avatar.png" alt="Ahmed Ashraf Badawi">
+</div>
+</div>
 <p class="rise" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: clamp(22px, 2.6vw, 32px); font-weight: 500; color: #C8F25A; animation-delay: .12s">E-commerce Operations &amp; Media Buying</p>
 <p class="rise" style="margin: 0; max-width: 740px; font-size: 18px; line-height: 1.65; color: #B9BCC3; animation-delay: .18s">2+ years building and running Shopify e-commerce operations from 0 to 1, backed by 16+ years of hands-on operations. Experienced as the sole technical &amp; e-commerce owner—from store launch, domain migration, and mobile apps to CRM, ERP automation, and paid acquisition.</p>
 <div class="rise" style="display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .24s">
